@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+requests
+httpx
+faster-whisper
+soundfile
+numpy
+openai
+python-dotenv
+chromadb
+sentence-transformers<4.0
+firebase-admin

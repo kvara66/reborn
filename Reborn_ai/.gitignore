@@ -1,0 +1,44 @@
+# 환경 변수 & 키 (절대 올리면 안 됨)
+.env
+firebase_service_account.json
+
+# 외부 라이브러리 (RunPod에서 별도 설치)
+GPT_SoVITS/
+
+# Claude 설정
+.claude/
+*.pem
+*.key
+
+# Python 환경
+venv/
+venv311/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 생성 파일 (로컬/서버에서 생성됨)
+output/
+faces/
+logs/
+
+# GPT-SoVITS 모델 파일 (용량 너무 큼, 볼륨에 저장)
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+GPT_SoVITS/pretrained_models/
+GPT_SoVITS/logs/
+
+# ChromaDB
+chroma_db/
+*.sqlite3
+
+# 기타
+.DS_Store
+*.log
+temp/
+tmp/
